@@ -1,0 +1,13 @@
+Age,Fever,Cough,Headache,Disease
+20,1,1,0,Flu
+25,1,1,1,Flu
+30,1,0,1,Flu
+35,0,0,0,Allergy
+40,0,1,1,Allergy
+45,1,1,1,Flu
+22,0,0,0,Allergy
+28,0,0,0,Allergy
+32,0,0,0,Allergy
+38,0,0,0,Allergy
+42,0,0,0,Allergy
+48,0,0,0,Allergy
